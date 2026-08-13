@@ -85,7 +85,7 @@ export const resumeData = {
     "Developed full-stack applications showcasing strong proficiency in web technologies."
   ],
   responsibilities: [
-    "Technical Team Member: Web Development Cell (WDC)",
-    "Member: Anuvrat Departmental Club (ECE)"
+    "Concept Development Team: Web Development Cell (WDC)",
+    "Event Management Lead: Anuvrat Departmental Club (ECE)"
   ]
 };
