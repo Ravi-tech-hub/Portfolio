@@ -16,7 +16,7 @@ export const resumeData = {
       institution: "National Institute of Technology Sikkim",
       degree: "Bachelor of Technology in Electronics and Communication Engineering",
       year: "June 2027",
-      grade: "CGPA: 7.93 / 10",
+      grade: "CGPA: 7.97 / 10",
       location: "Ravangla, Sikkim"
     },
     {
